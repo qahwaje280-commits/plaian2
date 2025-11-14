@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خطة الإرشاد السنوية 2025-2026 - مدرسة ذكور مخيم عمان الإعدادية الأولى</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* تنسيقات عامة */
+        :root {
+            --primary-color: #2c5aa0;
+            --secondary-color: #4caf50;
+            --accent-color: #ff9800;
+            --light-color: #f5f9ff;
+            --dark-color: #1a237e;
+            --camp-color: #e64a19;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f0f4f8;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* تنسيقات العنوان الرئيسي */
+        .main-header {
+            background: linear-gradient(135deg, var(--primary-color), var(--dark-color));
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .main-header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" opacity="0.1"><path d="M30,30 Q50,10 70,30 T90,50 T70,70 T50,90 T30,70 T10,50 T30,30 Z" fill="white"/></svg>');
+            background-size: 200px;
+        }
+        
+        .main-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            position: relative;
+        }
+        
+        .main-header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            position: relative;
+        }
+        
+        .school-badge {
+            background-color: var(--camp-color);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            display: inline-block;
+            margin-top: 15px;
+            position: relative;
+        }
+        
+        /* تنسيقات الأقسام */
+        .section {
+            background-color: white;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+        }
+        
+        .section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .section-title {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        .section-title i {
+            margin-left: 10px;
+            color: var(--accent-color);
+        }
+        
+        /* تنسيقات القوائم */
+        ul {
+            list-style-type: none;
+            padding-right: 20px;
+        }
+        
+        li {
+            margin-bottom: 10px;
+            padding-right: 15px;
+            position: relative;
+        }
+        
+        li:before {
+            content: "•";
+            color: var(--secondary-color);
+            font-weight: bold;
+            position: absolute;
+            right: -15px;
+        }
+        
+        /* تنسيقات الجداول */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        
+        th, td {
+            padding: 12px 15px;
+            text-align: right;
+            border: 1px solid #ddd;
+        }
+        
+        th {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        
+        /* تنسيقات SWOT */
+        .swot-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        
+        .swot-item {
+            padding: 15px;
+            border-radius: 8px;
+            min-height: 200px;
+        }
+        
+        .strengths {
+            background-color: #e8f5e9;
+            border-right: 5px solid var(--secondary-color);
+        }
+        
+        .weaknesses {
+            background-color: #ffebee;
+            border-right: 5px solid #f44336;
+        }
+        
+        .opportunities {
+            background-color: #e3f2fd;
+            border-right: 5px solid var(--primary-color);
+        }
+        
+        .threats {
+            background-color: #fff3e0;
+            border-right: 5px solid var(--accent-color);
+        }
+        
+        .swot-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .swot-title i {
+            margin-left: 8px;
+        }
+        
+        /* تنسيقات الأزرار والتفاعلات */
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+        
+        .btn:hover {
+            background-color: var(--dark-color);
+        }
+        
+        .print-btn {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            z-index: 100;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+        }
+        
+        .edit-btn {
+            background-color: var(--accent-color);
+            padding: 6px 12px;
+            font-size: 0.9rem;
+        }
+        
+        .edit-btn:hover {
+            background-color: #e68900;
+        }
+        
+        .save-btn {
+            background-color: var(--secondary-color);
+            padding: 6px 12px;
+            font-size: 0.9rem;
+        }
+        
+        .save-btn:hover {
+            background-color: #3d8b40;
+        }
+        
+        /* تنسيقات الاستجابة للشاشات المختلفة */
+        @media (max-width: 768px) {
+            .swot-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .main-header h1 {
+                font-size: 2rem;
+            }
+            
+            table {
+                display: block;
+                overflow-x: auto;
+            }
+            
+            .vision-mission {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* تنسيقات إضافية للجمال */
+        .highlight-box {
+            background-color: var(--light-color);
+            border-right: 4px solid var(--accent-color);
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+        
+        .vision-mission {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 25px 0;
+        }
+        
+        .vision, .mission {
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        
+        .vision {
+            background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+            border: 2px solid var(--primary-color);
+        }
+        
+        .mission {
+            background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+            border: 2px solid var(--secondary-color);
+        }
+        
+        .vision h3, .mission h3 {
+            color: var(--dark-color);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+        
+        .camp-focus {
+            background-color: #fff8e1;
+            border-right: 4px solid var(--camp-color);
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+        
+        .camp-focus h4 {
+            color: var(--camp-color);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .camp-focus h4 i {
+            margin-left: 8px;
+        }
+        
+        /* تأثيرات للعناصر */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.5s ease, transform 0.5s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* تنسيقات الرسوم البيانية البسيطة */
+        .stats-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .stat-card {
+            background: white;
+            border-radius: 8px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            border-top: 4px solid var(--primary-color);
+        }
+        
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            margin: 10px 0;
+        }
+        
+        .stat-label {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        /* تخصيص لمدرسة المخيم */
+        .camp-section {
+            border-right: 4px solid var(--camp-color);
+        }
+        
+        .edit-note {
+            background-color: #e1f5fe;
+            padding: 10px 15px;
+            border-radius: 5px;
+            margin: 10px 0;
+            font-size: 0.9rem;
+            color: #01579b;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        /* شارة المدرسة */
+        .school-header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 10px;
+        }
+        
+        .school-logo {
+            width: 80px;
+            height: 80px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: var(--primary-color);
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        
+        /* تنسيقات التعديل */
+        .editable {
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+            padding: 2px 4px;
+            border-radius: 3px;
+        }
+        
+        .editable:hover {
+            background-color: rgba(0, 0, 0, 0.05);
+        }
+        
+        .editing {
+            background-color: #fffde7;
+            box-shadow: 0 0 0 2px var(--accent-color);
+        }
+        
+        .edit-controls {
+            display: flex;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        
+        /* تنسيقات محرر النص */
+        .text-editor {
+            width: 100%;
+            min-height: 100px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: inherit;
+            font-size: inherit;
+            resize: vertical;
+        }
+        
+        .list-editor {
+            width: 100%;
+            min-height: 150px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: inherit;
+            font-size: inherit;
+            resize: vertical;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="main-header">
+            <div class="school-header">
+                <div class="school-logo">
+                    <i class="fas fa-school"></i>
+                </div>
+                <div>
+                    <h1>خطة التوجيه والإرشاد السنوية</h1>
+                    <p>للعام الدراسي 2025-2026 - مدرسة ذكور مخيم عمان الإعدادية الأولى</p>
+                </div>
+            </div>
+            <div class="school-badge">
+                <i class="fas fa-map-marker-alt"></i> مدرسة ذكور مخيم عمان الإعدادية الأولى
+            </div>
+        </header>
+        
+        <section class="section fade-in">
+            <h2 class="section-title">
+                <span><i class="fas fa-eye"></i> الرؤية والرسالة</span>
+                <button class="btn edit-btn" onclick="toggleEdit('vision-mission')">
+                    <i class="fas fa-edit"></i> تعديل
+                </button>
+            </h2>
+            
+            <div class="vision-mission">
+                <div class="vision">
+                    <h3><i class="fas fa-binoculars"></i> الرؤية</h3>
+                    <div class="editable" id="vision-text" onclick="startEditing('vision-text')">
+                        تطوير بيئة تعليمية داعمة وشاملة للطلاب اللاجئين، تعزز قدراتهم النفسية والاجتماعية والأكاديمية، وتساعدهم على تجاوز التحديات وتحقيق النجاح في حياتهم.
+                    </div>
+                </div>
+                
+                <div class="mission">
+                    <h3><i class="fas fa-bullseye"></i> الرسالة</h3>
+                    <div class="editable" id="mission-text" onclick="startEditing('mission-text')">
+                        توفير برامج إرشادية متكاملة تراعي الاحتياجات الخاصة للطلاب اللاجئين، وتعزز صحتهم النفسية، وتنمي مهاراتهم الحياتية، وتدعم اندماجهم الإيجابي في المجتمع.
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section fade-in">
+            <h2 class="section-title">
+                <span><i class="fas fa-list-ul"></i> أولاً: الخطة المعلنة</span>
+                <button class="btn edit-btn" onclick="toggleEdit('plan-announced')">
+                    <i class="fas fa-edit"></i> تعديل
+                </button>
+            </h2>
+            <div class="highlight-box">
+                <p>تشمل الخطة المعلنة العناصر الأساسية التي تمثل الإطار العام لخطة التوجيه والإرشاد</p>
+            </div>
+            <ul id="plan-list">
+                <li>الرؤية</li>
+                <li>الرسالة</li>
+                <li>نموذج أهداف المرشد</li>
+                <li>الأولويات</li>
+                <li>الأهداف الكبرى</li>
+                <li>مصادر بناء الخطة</li>
+                <li>تحليل SWOT</li>
+                <li>معلومات منتمية (أعداد المدارس، الطلبة، المراحل الدراسية)</li>
+                <li>خريطة مؤسسات المجتمع المحلي المحيطة بالمدرسة</li>
+            </ul>
+        </section>
+        
+        <section class="section fade-in">
+            <h2 class="section-title">
+                <span><i class="fas fa-tasks"></i> ثانياً: الخطة الإجرائية</span>
+                <button class="btn edit-btn" onclick="toggleEdit('procedural-plan')">
+                    <i class="fas fa-edit"></i> تعديل
+                </button>
+            </h2>
+            <p>تشمل الخطة الإجرائية التفاصيل التنفيذية لخطة التوجيه والإرشاد:</p>
+            <ul id="procedural-list">
+                <li>الأهداف الرئيسية المخطط لها من قبل المرشد المدرسي</li>
+                <li>مؤشرات الأداء لكل هدف</li>
+                <li>المجالات والجوانب المحددة لخطة التوجيه والإرشاد</li>
+            </ul>
+            
+            <div style="display: flex; justify-content: space-around; flex-wrap: wrap; margin-top: 20px;">
+                <div style="background: #e8f5e9; padding: 15px; border-radius: 8px; margin: 10px; min-width: 200px;">
+                    <h3 style="color: var(--secondary-color);">الجوانب</h3>
+                    <ul id="aspects-list">
+                        <li>الجانب النمائي</li>
+                        <li>الجانب الوقائي</li>
+                        <li>الجانب العلاجي</li>
+                    </ul>
+                </div>
+                
+                <div style="background: #e3f2fd; padding: 15px; border-radius: 8px; margin: 10px; min-width: 200px;">
+                    <h3 style="color: var(--primary-color);">المجالات</h3>
+                    <ul id="domains-list">
+                        <li>المجال الأكاديمي</li>
+                        <li>المجال الاجتماعي الانفعالي</li>
+                        <li>التوجيه المهني</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section fade-in camp-section">
+            <h2 class="section-title">
+                <span><i class="fas fa-bullseye"></i> نموذج أهداف المرشد</span>
+                <button class="btn edit-btn" onclick="toggleEdit('counselor-goals')">
+                    <i class="fas fa-edit"></i> تعديل
+                </button>
+            </h2>
+            <div class="highlight-box">
+                <h3>الأهداف الشخصية</h3>
+                <div class="editable" id="personal-goals" onclick="startEditing('personal-goals')">
+                    تطوير المهارات الشخصية والقيادية للمرشد الطلابي وتحسين القدرة على التواصل الفعال مع الطلبة اللاجئين وأولياء أمورهم، مع مراعاة الحساسية الثقافية والظروف الخاصة.
+                </div>
+                
+                <h3>الأهداف المهنية</h3>
+                <div class="editable" id="professional-goals" onclick="startEditing('professional-goals')">
+                    رفع مستوى الكفاءة المهنية من خلال المشاركة في البرامج التدريبية المتخصصة في التعامل مع الصدمات والاحتياجات النفسية للطلاب اللاجئين.
+                </div>
+                
+                <h3>أنشطة أرغب بتحقيقها بهدف التطور المهني لدي</h3>
+                <div class="editable" id="activities-goals" onclick="startEditing('activities-goals')">
+                    المشاركة في مؤتمرات الإرشاد الطلابي المتخصصة بفئة اللاجئين، تطوير أدوات تقييم تلائم الخلفيات الثقافية المتنوعة، إنشاء شبكة دعم مع المرشدين في مدارس اللاجئين الأخرى.
+                </div>
+            </div>
+            
+            <div class="edit-note">
+                <i class="fas fa-edit"></i> يمكنك تعديل هذه الأهداف حسب احتياجاتك الخاصة
+            </div>
+        </section>
+        
+        <section class="section fade-in">
+            <h2 class="section-title">
+                <span><i class="fas fa-book"></i> مصادر بناء الخطة</span>
+                <button class="btn edit-btn" onclick="toggleEdit('plan-sources')">
+                    <i class="fas fa-edit"></i> تعديل
+                </button>
+            </h2>
+            <ol id="sources-list" style="padding-right: 20px;">
+                <li>تحليل استبانات الحاجات المختلفة.</li>
+                <li>سجل حصر الطلبة ذوي الحاجات الإرشادية.</li>
+                <li>أولويات برنامج التربية والتعليم.</li>
+                <li>التغذية الراجعة من خطة العام الماضي.</li>
+                <li>تقرير أداة التقييم الذاتي للمرشد المدرسي للعام الماضي.</li>
+                <li>المستجدات التربوية.</li>
+            </ol>
+            
+            <div class="edit-note">
+                <i class="fas fa-edit"></i> يمكنك إضافة المزيد من المصادر حسب الحاجة
+            </div>
+        </section>
+        
+        <section class="section fade-in camp-section">
+            <h2 class="section-title">
+                <span><i class="fas fa-heart"></i> الحاجات الإرشادية ومصادرها</span>
+                <button class="btn edit-btn" onclick="toggleEdit('needs-table')">
+                    <i class="fas fa-edit"></i> تعديل
+                </button>
+            </h2>
+            <table id="needs-table">
+                <thead>
+                    <tr>
+                        <th>الرقم</th>
+                        <th>الحاجة</th>
+                        <th>الفئة المستهدفة</th>
+                        <th>المصدر</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td class="editable" onclick="startEditingCell(this)">دعم الصحة النفسية والتعامل مع الصدمات</td>
+                        <td class="editable" onclick="startEditingCell(this)">طلاب مخيم عمان</td>
+                        <td class="editable" onclick="startEditingCell(this)">ملاحظات المعلمين والأخصائيين</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td class="editable" onclick="startEditingCell(this)">تعزيز الاندماج الاجتماعي</td>
+                        <td class="editable" onclick="startEditingCell(this)">طلاب جدد من خلفيات متنوعة</td>
+                        <td class="editable" onclick="startEditingCell(this)">استبيانات الاندماج الاجتماعي</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td class="editable" onclick="startEditingCell(this)">تحسين التحصيل الدراسي</td>
+                        <td class="editable" onclick="startEditingCell(this)">طلبة الصفوف الإعدادية</td>
+                        <td class="editable" onclick="startEditingCell(this)">نتائج الاختبارات</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td class="editable" onclick="startEditingCell(this)">التوجيه المهني وبناء المهارات</td>
+                        <td class="editable" onclick="startEditingCell(this)">طلبة الصفوف العليا</td>
+                        <td class="editable" onclick="startEditingCell(this)">استبيانات التوجه المهني</td>
+                    </tr>
+                    <tr>
+                        <td class="editable" onclick="startEditingCell(this)"></td>
+                        <td class="editable" onclick="startEditingCell(this)"></td>
+                        <td class="editable" onclick="startEditingCell(this)"></td>
+                        <td class="editable" onclick="startEditingCell(this)"></td>
+                    </tr>
+                    <tr>
+                        <td class="editable" onclick="startEditingCell(this)"></td>
+                        <td class="editable" onclick="startEditingCell(this)"></td>
+                        <td class="editable" onclick="startEditingCell(this)"></td>
+                        <td class="editable" onclick="startEditingCell(this)"></td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="edit-note">
+                <i class="fas fa-edit"></i> يمكنك إضافة المزيد من الحاجات الإرشادية في الجدول أعلاه
+            </div>
+        </section>
+        
+        <section class="section fade-in">
+            <h2 class="section-title">
+                <span><i class="fas fa-chart-pie"></i> معلومات منتمية</span>
+                <button class="btn edit-btn" onclick="toggleEdit('info-table')">
+                    <i class="fas fa-edit"></i> تعديل
+                </button>
+            </h2>
+            
+            <div class="stats-container">
+                <div class="stat-card">
+                    <i class="fas fa-school" style="font-size: 2rem; color: var(--primary-color);"></i>
+                    <div class="stat-number">1</div>
+                    <div class="stat-label">مدرسة</div>
+                </div>
+                
+                <div class="stat-card">
+                    <i class="fas fa-user-graduate" style="font-size: 2rem; color: var(--secondary-color);"></i>
+                    <div class="stat-number">320</div>
+                    <div class="stat-label">طالب إجمالي</div>
+                </div>
+                
+                <div class="stat-card">
+                    <i class="fas fa-male" style="font-size: 2rem; color: var(--accent-color);"></i>
+                    <div class="stat-number">320</div>
+                    <div class="stat-label">طالب ذكور</div>
+                </div>
+                
+                <div class="stat-card">
+                    <i class="fas fa-campground" style="font-size: 2rem; color: var(--camp-color);"></i>
+                    <div class="stat-number">1</div>
+                    <div class="stat-label">مدرسة في المخيم</div>
+                </div>
+            </div>
+            
+            <table id="info-table">
+                <thead>
+                    <tr>
+                        <th>المدارس المسؤول عنها</th>
+                        <th>أعداد الطلبة في كل مدرسة</th>
+                        <th>بيئة المدرسة</th>
+                        <th>فئة الطلبة</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="editable" onclick="startEditingCell(this)">مدرسة ذكور مخيم عمان الإعدادية الأولى</td>
+                        <td class="editable" onclick="startEditingCell(this)">320 طالب</td>
+                        <td class="editable" onclick="startEditingCell(this)">مخيم</td>
+                        <td class="editable" onclick="startEditingCell(this)">إعدادي</td>
+                    </tr>
+                    <tr>
+                        <td class="editable" onclick="startEditingCell(this)"></td>
+                        <td class="editable" onclick="startEditingCell(this)"></td>
+                        <td class="editable" onclick="startEditingCell(this)"></td>
+                        <td class="editable" onclick="startEditingCell(this)"></td>
+                    </tr>
+                    <tr>
+                        <td class="editable" onclick="startEditingCell(this)"></td>
+                        <td class="editable" onclick="startEditingCell(this)"></td>
+                        <td class="editable" onclick="startEditingCell(this)"></td>
+                        <td class="editable" onclick="startEditingCell(this)"></td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="edit-note">
+                <i class="fas fa-edit"></i> يمكنك إضافة المزيد من المعلومات في الجدول أعلاه
+            </div>
+        </section>
+        
+        <section class="section fade-in">
+            <h2 class="section-title">
+                <span><i class="fas fa-project-diagram"></i> تحليل SWOT</span>
+                <button class="btn edit-btn" onclick="toggleEdit('swot-analysis')">
+                    <i class="fas fa-edit"></i> تعديل
+                </button>
+            </h2>
+            <div class="swot-grid">
+                <div class="swot-item strengths">
+                    <div class="swot-title"><i class="fas fa-thumbs-up"></i> نقاط القوة (Strengths)</div>
+                    <ul id="strengths-list">
+                        <li>وجود فريق إرشادي متعاون</li>
+                        <li>دعم إدارة المدرسة للبرامج الإرشادية</li>
+                        <li>تنوع أساليب الإرشاد المستخدمة</li>
+                        <li>خبرة في التعامل مع الطلاب اللاجئين</li>
+                    </ul>
+                </div>
+                
+                <div class="swot-item weaknesses">
+                    <div class="swot-title"><i class="fas fa-thumbs-down"></i> نقاط الضعف (Weaknesses)</div>
+                    <ul id="weaknesses-list">
+                        <li>قلة الوقت المخصص للجلسات الإرشادية الفردية</li>
+                        <li>نقص بعض الوسائل التعليمية المساعدة</li>
+                        <li>صعوبة متابعة بعض الحالات خارج المدرسة</li>
+                        <li>تحديات اللغة مع بعض الطلاب الجدد</li>
+                    </ul>
+                </div>
+                
+                <div class="swot-item opportunities">
+                    <div class="swot-title"><i class="fas fa-bullseye"></i> الفرص المتاحة (Opportunities)</div>
+                    <ul id="opportunities-list">
+                        <li>شراكات مع مؤسسات المجتمع المحلي</li>
+                        <li>برامج تدريبية جديدة للمرشدين</li>
+                        <li>تطور تقنيات التواصل عن بعد</li>
+                        <li>اهتمام دولي بدعم برامج اللاجئين</li>
+                    </ul>
+                </div>
+                
+                <div class="swot-item threats">
+                    <div class="swot-title"><i class="fas fa-exclamation-triangle"></i> التهديدات (Threats)</div>
+                    <ul id="threats-list">
+                        <li>تغيرات في السياسات التعليمية</li>
+                        <li>تزايد الضغوط النفسية على الطلبة اللاجئين</li>
+                        <li>تحديات التمويل للبرامج الإرشادية</li>
+                        <li>ظروف معيشية صعبة للطلاب في المخيمات</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section fade-in">
+            <h2 class="section-title">
+                <span><i class="fas fa-map-marked-alt"></i> خريطة مؤسسات المجتمع المحلي المحيطة بالمدرسة</span>
+                <button class="btn edit-btn" onclick="toggleEdit('community-table')">
+                    <i class="fas fa-edit"></i> تعديل
+                </button>
+            </h2>
+            <table id="community-table">
+                <thead>
+                    <tr>
+                        <th>رقم الهاتف</th>
+                        <th>نوع الخدمة التي تقدمها المؤسسة</th>
+                        <th>المؤسسات ذات العلاقة</th>
+                        <th>المدرسة</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="editable" onclick="startEditingCell(this)">06-1234567</td>
+                        <td class="editable" onclick="startEditingCell(this)">دعم نفسي واجتماعي</td>
+                        <td class="editable" onclick="startEditingCell(this)">مركز الإرشاد الأسري</td>
+                        <td class="editable" onclick="startEditingCell(this)">مدرسة ذكور مخيم عمان الإعدادية الأولى</td>
+                    </tr>
+                    <tr>
+                        <td class="editable" onclick="startEditingCell(this)">06-7654321</td>
+                        <td class="editable" onclick="startEditingCell(this)">تدريب مهني</td>
+                        <td class="editable" onclick="startEditingCell(this)">مركز التدريب المجتمعي</td>
+                        <td class="editable" onclick="startEditingCell(this)">مدرسة ذكور مخيم عمان الإعدادية الأولى</td>
+                    </tr>
+                    <tr>
+                        <td class="editable" onclick="startEditingCell(this)">06-5554444</td>
+                        <td class="editable" onclick="startEditingCell(this)">رعاية صحية</td>
+                        <td class="editable" onclick="startEditingCell(this)">عيادة الصحة المدرسية</td>
+                        <td class="editable" onclick="startEditingCell(this)">مدرسة ذكور مخيم عمان الإعدادية الأولى</td>
+                    </tr>
+                    <tr>
+                        <td class="editable" onclick="startEditingCell(this)"></td>
+                        <td class="editable" onclick="startEditingCell(this)"></td>
+                        <td class="editable" onclick="startEditingCell(this)"></td>
+                        <td class="editable" onclick="startEditingCell(this)"></td>
+                    </tr>
+                    <tr>
+                        <td class="editable" onclick="startEditingCell(this)"></td>
+                        <td class="editable" onclick="startEditingCell(this)"></td>
+                        <td class="editable" onclick="startEditingCell(this)"></td>
+                        <td class="editable" onclick="startEditingCell(this)"></td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="edit-note">
+                <i class="fas fa-edit"></i> يمكنك إضافة المزيد من المؤسسات في الجدول أعلاه
+            </div>
+        </section>
+        
+        <button class="btn print-btn" onclick="window.print()">
+            <i class="fas fa-print"></i> طباعة الخطة
+        </button>
+    </div>
+
+    <script>
+        // تأثير التدرج في الظهور للعناصر
+        document.addEventListener('DOMContentLoaded', function() {
+            const fadeElements = document.querySelectorAll('.fade-in');
+            
+            const fadeInOnScroll = function() {
+                fadeElements.forEach(element => {
+                    const elementTop = element.getBoundingClientRect().top;
+                    const elementVisible = 150;
+                    
+                    if (elementTop < window.innerHeight - elementVisible) {
+                        element.classList.add('visible');
+                    }
+                });
+            };
+            
+            // التحقق عند التحميل وعند التمرير
+            fadeInOnScroll();
+            window.addEventListener('scroll', fadeInOnScroll);
+        });
+        
+        // تمكين التعديل على الجداول
+        document.querySelectorAll('td.editable').forEach(cell => {
+            cell.addEventListener('dblclick', function() {
+                startEditingCell(this);
+            });
+        });
+        
+        // دالة لبدء التعديل على خلية الجدول
+        function startEditingCell(cell) {
+            const currentText = cell.textContent;
+            const input = document.createElement('input');
+            input.type = 'text';
+            input.value = currentText;
+            input.style.width = '100%';
+            input.style.border = 'none';
+            input.style.background = 'transparent';
+            input.style.fontSize = 'inherit';
+            input.style.fontFamily = 'inherit';
+            
+            cell.textContent = '';
+            cell.appendChild(input);
+            input.focus();
+            
+            input.addEventListener('blur', function() {
+                cell.textContent = this.value || ' ';
+                cell.classList.remove('editing');
+            });
+            
+            input.addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    this.blur();
+                }
+            });
+            
+            cell.classList.add('editing');
+        }
+        
+        // دالة لبدء التعديل على النصوص
+        function startEditing(elementId) {
+            const element = document.getElementById(elementId);
+            const currentText = element.textContent;
+            
+            const textarea = document.createElement('textarea');
+            textarea.className = 'text-editor';
+            textarea.value = currentText;
+            
+            element.textContent = '';
+            element.appendChild(textarea);
+            textarea.focus();
+            
+            const controlsDiv = document.createElement('div');
+            controlsDiv.className = 'edit-controls';
+            
+            const saveBtn = document.createElement('button');
+            saveBtn.className = 'btn save-btn';
+            saveBtn.innerHTML = '<i class="fas fa-save"></i> حفظ';
+            saveBtn.onclick = function() {
+                element.textContent = textarea.value;
+                element.classList.remove('editing');
+            };
+            
+            const cancelBtn = document.createElement('button');
+            cancelBtn.className = 'btn edit-btn';
+            cancelBtn.innerHTML = '<i class="fas fa-times"></i> إلغاء';
+            cancelBtn.onclick = function() {
+                element.textContent = currentText;
+                element.classList.remove('editing');
+            };
+            
+            controlsDiv.appendChild(saveBtn);
+            controlsDiv.appendChild(cancelBtn);
+            element.appendChild(controlsDiv);
+            
+            element.classList.add('editing');
+        }
+        
+        // دالة لتبديل وضع التعديل على القوائم
+        function toggleEdit(sectionId) {
+            let listElement;
+            
+            switch(sectionId) {
+                case 'vision-mission':
+                    // تم التعامل معها بشكل منفصل
+                    break;
+                case 'plan-announced':
+                    listElement = document.getElementById('plan-list');
+                    break;
+                case 'procedural-plan':
+                    listElement = document.getElementById('procedural-list');
+                    break;
+                case 'counselor-goals':
+                    // تم التعامل معها بشكل منفصل
+                    break;
+                case 'plan-sources':
+                    listElement = document.getElementById('sources-list');
+                    break;
+                case 'needs-table':
+                    // تم التعامل معها بشكل منفصل
+                    break;
+                case 'info-table':
+                    // تم التعامل معها بشكل منفصل
+                    break;
+                case 'swot-analysis':
+                    // التعامل مع تحليل SWOT بشكل منفصل
+                    editSwotSection();
+                    return;
+                case 'community-table':
+                    // تم التعامل معها بشكل منفصل
+                    break;
+            }
+            
+            if (listElement && !listElement.classList.contains('editing')) {
+                const currentHTML = listElement.innerHTML;
+                
+                const textarea = document.createElement('textarea');
+                textarea.className = 'list-editor';
+                textarea.value = currentHTML.replace(/<li>/g, '').replace(/<\/li>/g, '\n').replace(/<[^>]*>/g, '');
+                
+                listElement.innerHTML = '';
+                listElement.appendChild(textarea);
+                
+                const controlsDiv = document.createElement('div');
+                controlsDiv.className = 'edit-controls';
+                
+                const saveBtn = document.createElement('button');
+                saveBtn.className = 'btn save-btn';
+                saveBtn.innerHTML = '<i class="fas fa-save"></i> حفظ';
+                saveBtn.onclick = function() {
+                    const lines = textarea.value.split('\n').filter(line => line.trim() !== '');
+                    let newHTML = '';
+                    lines.forEach(line => {
+                        newHTML += `<li>${line.trim()}</li>`;
+                    });
+                    listElement.innerHTML = newHTML;
+                    listElement.classList.remove('editing');
+                };
+                
+                const cancelBtn = document.createElement('button');
+                cancelBtn.className = 'btn edit-btn';
+                cancelBtn.innerHTML = '<i class="fas fa-times"></i> إلغاء';
+                cancelBtn.onclick = function() {
+                    listElement.innerHTML = currentHTML;
+                    listElement.classList.remove('editing');
+                };
+                
+                controlsDiv.appendChild(saveBtn);
+                controlsDiv.appendChild(cancelBtn);
+                listElement.appendChild(controlsDiv);
+                
+                listElement.classList.add('editing');
+            }
+        }
+        
+        // دالة خاصة لتحرير تحليل SWOT
+        function editSwotSection() {
+            const strengthsList = document.getElementById('strengths-list');
+            const weaknessesList = document.getElementById('weaknesses-list');
+            const opportunitiesList = document.getElementById('opportunities-list');
+            const threatsList = document.getElementById('threats-list');
+            
+            [strengthsList, weaknessesList, opportunitiesList, threatsList].forEach(list => {
+                if (!list.classList.contains('editing')) {
+                    const currentHTML = list.innerHTML;
+                    
+                    const textarea = document.createElement('textarea');
+                    textarea.className = 'list-editor';
+                    textarea.value = currentHTML.replace(/<li>/g, '').replace(/<\/li>/g, '\n').replace(/<[^>]*>/g, '');
+                    
+                    list.innerHTML = '';
+                    list.appendChild(textarea);
+                    
+                    const controlsDiv = document.createElement('div');
+                    controlsDiv.className = 'edit-controls';
+                    
+                    const saveBtn = document.createElement('button');
+                    saveBtn.className = 'btn save-btn';
+                    saveBtn.innerHTML = '<i class="fas fa-save"></i> حفظ';
+                    saveBtn.onclick = function() {
+                        const lines = textarea.value.split('\n').filter(line => line.trim() !== '');
+                        let newHTML = '';
+                        lines.forEach(line => {
+                            newHTML += `<li>${line.trim()}</li>`;
+                        });
+                        list.innerHTML = newHTML;
+                        list.classList.remove('editing');
+                    };
+                    
+                    const cancelBtn = document.createElement('button');
+                    cancelBtn.className = 'btn edit-btn';
+                    cancelBtn.innerHTML = '<i class="fas fa-times"></i> إلغاء';
+                    cancelBtn.onclick = function() {
+                        list.innerHTML = currentHTML;
+                        list.classList.remove('editing');
+                    };
+                    
+                    controlsDiv.appendChild(saveBtn);
+                    controlsDiv.appendChild(cancelBtn);
+                    list.appendChild(controlsDiv);
+                    
+                    list.classList.add('editing');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
